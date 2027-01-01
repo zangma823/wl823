@@ -15,7 +15,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         webView.uiDelegate = self
         webView.allowsBackForwardNavigationGestures = true
 
-        window = makeWindow(width: 1280, height: 800, title: "家庭网络")
+        window = makeWindow(width: 1280, height: 800, title: "HOME NETWORK")
         window.contentView = webView
         window.center()
         window.makeKeyAndOrderFront(nil)
@@ -50,7 +50,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         popup.uiDelegate = self
         popup.allowsBackForwardNavigationGestures = true
 
-        let host = navigationAction.request.url?.host ?? "家庭网络"
+        let host = navigationAction.request.url?.host ?? "HOME NETWORK"
         let win = makeWindow(width: 1100, height: 750, title: host)
         win.contentView = popup
         // Cascade slightly from the main window so it is clearly a new window.
@@ -87,7 +87,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         let appMenu = NSMenu()
         appMenu.addItem(withTitle: "重新加载", action: #selector(reloadPage), keyEquivalent: "r")
         appMenu.addItem(.separator())
-        appMenu.addItem(withTitle: "退出家庭网络", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+        appMenu.addItem(withTitle: "退出 HOME NETWORK", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         appItem.submenu = appMenu
         NSApp.mainMenu = mainMenu
     }
