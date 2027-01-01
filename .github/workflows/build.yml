@@ -16,10 +16,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: HomeNetwork-Mac
-          path: HOME-NETWORK-Mac.zip
+          path: HomeNetwork-Mac.zip
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release delete v1.0.2 --yes --cleanup-tag || true
-          gh release create v1.0.2 "HOME-NETWORK-Mac.zip" --title "HOME NETWORK Mac 版" --notes "独立窗口 WKWebView，不跳浏览器。下载解压覆盖安装。"
+          gh release delete v1.0.3 --yes --cleanup-tag || true
+          gh release create v1.0.3 "HomeNetwork-Mac.zip" --title "HomeNetwork Mac 版" --notes "独立窗口 WKWebView，不跳浏览器。下载解压覆盖安装。"
