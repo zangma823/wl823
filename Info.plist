@@ -3,15 +3,15 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleName</key>
-	<string>家庭网络</string>
+	<string>HOME NETWORK</string>
 	<key>CFBundleDisplayName</key>
-	<string>家庭网络</string>
+	<string>HOME NETWORK</string>
 	<key>CFBundleIdentifier</key>
 	<string>local.zang.homenetwork</string>
 	<key>CFBundleVersion</key>
-	<string>1.0.1</string>
+	<string>1.0.2</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.1</string>
+	<string>1.0.2</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleExecutable</key>
